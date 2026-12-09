@@ -1,3 +1,5 @@
 # LDIM 2.0 asset links
 
 - [Footer image](https://raw.githubusercontent.com/Olololoy/app-assets-2/c80a1544941617f2fd988ed35383c439e177a641/ldim_2_0/footer/footer.png)
+
+- [Transparent footer, 660 × 732](https://raw.githubusercontent.com/Olololoy/app-assets-2/e33fe425e89993f9765eb4f74ad8be28325b3d1d/ldim_2_0/footer/footer_transparent_660x732.png)
